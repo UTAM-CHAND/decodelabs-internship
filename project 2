@@ -1,0 +1,14 @@
+total = 0
+
+print("=== Expense Tracker ===")
+
+while True:
+    expense = float(input("Enter expense amount: "))
+    total = total + expense
+
+    choice = input("Do you want to add another expense? (yes/no): ").lower()
+
+    if choice != "yes":
+        break
+
+print("\nTotal Spent =", total)
